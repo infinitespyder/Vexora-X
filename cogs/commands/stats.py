@@ -127,14 +127,14 @@ class Stats(commands.Cog):
         general_embed.add_field(name="Commands Stats", value=f"** Total CMDS : {all_cmds}\n Slash CMDS : {slash_cmds}**")
       #  general_embed.add_field(name="Latency", value=f"```[ Bot ]: {round(sh.latency * 800)}ms\n[ Database ]: 0.5ms```")
         general_embed.set_thumbnail(url=ctx.me.display_avatar.url)
-        general_embed.set_footer(text="Devloped By Vexora X Development™", icon_url="https://cdn.discordapp.com/avatars/1396114795102470196/198b9bc616ec574f6fd2f7121a1d3abc.png?size=1024")
+        general_embed.set_footer(text="Developed By NoveX Development™💖", icon_url="https://cdn.discordapp.com/avatars/1396114795102470196/198b9bc616ec574f6fd2f7121a1d3abc.png?size=1024")
 
         # Team Embed
         team_embed = Embed(title="Team Stats",
                            description="`There is only one person Who Made Me, Thanks To Him ❤️.`", color=0xFF0000)
         team_embed.add_field(name="Main Owner",
                              value="**[01]. [InfiniteSpyder](https://discord.com/users/1419278412559810580)**", inline=False)
-        team_embed.set_footer(text="Developed By NoveX Development™", icon_url="https://cdn.discordapp.com/avatars/1396114795102470196/198b9bc616ec574f6fd2f7121a1d3abc.png?size=1024")
+        team_embed.set_footer(text="Developed By NoveX Development™💖", icon_url="https://cdn.discordapp.com/avatars/1396114795102470196/198b9bc616ec574f6fd2f7121a1d3abc.png?size=1024")
         team_embed.set_thumbnail(url=ctx.me.display_avatar.url)
 
         # Code Analysis Embed

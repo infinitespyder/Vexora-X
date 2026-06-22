@@ -75,10 +75,16 @@ class zyrox(commands.AutoShardedBot):
             (discord.ActivityType.playing, f"{prefix}help | Security in your Server"),
             (discord.ActivityType.watching, f"{user_count} users"),
             (discord.ActivityType.watching, f"{guild_count} servers"),
-            (discord.ActivityType.listening, "Killing Nukers"),
+            (discord.ActivityType.listening, "Killing Nukers & Raiders!"),
             (discord.ActivityType.playing, "Protector Vexora X"),
             (discord.ActivityType.listening, "NoveX Development")
-            (discord.ActivityType.listening, "Developed by Infinitespyder")
+            (discord.ActivityType.listening, "Developed by Infinitespyder For Excellence")
+            (discord.ActivityType.playing, "Next Gen Discord Bot Built For Excellence")
+            (discord.ActivityType.playing, "Banned Miilions Of Nukers & Raiders!")
+            (discord.ActivityType.playing, "The Saver Vexora X")
+            (discord.ActivityType.watching, f"Adding thousands Of Insane Commands Every Month")
+            (discord.ActivityType.watching, f"The OG Vexora X")
+
         ]
 
         current = self.status_list[self.status_index % len(self.status_list)]
